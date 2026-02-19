@@ -8,7 +8,13 @@ export default function MainLayout({
 	return (
 		<div className="flex min-h-screen">
 			<Sidebar />
-			{children}
+			<main
+				className="pt-16
+          md:pl-80
+          min-h-screen"
+			>
+				{children}
+			</main>
 		</div>
 	);
 }

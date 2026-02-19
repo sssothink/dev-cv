@@ -1,6 +1,6 @@
 export default function HomePage() {
 	return (
-		<main className="flex min-h-screen">
+		<main className="flex">
 			<section className="flex min-h-[calc(100vh-4rem)] items-center px-6">
 				<div className="mx-auto max-w-4xl w-full space-y-8">
 					<div className="space-y-4">
@@ -9,8 +9,9 @@ export default function HomePage() {
 						</h1>
 
 						<p className="text-lg text-muted-foreground max-w-2xl">
-							I create fast, production-ready applications using modern
-							technologies and clean UI systems.
+							Fullstack developer with 2+ years of experience building SaaS and
+							production-ready web applications using React, Next.js and
+							Node.js.
 						</p>
 					</div>
 
